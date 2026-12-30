@@ -1,7 +1,7 @@
 
 # Employee Attrition Prediction using Stacking Classifier
 
-> **Data Science Masterclass — Project 14**
+> **Data Science Masterclass — Project 10**
 
 Multi-level classification ensemble predicting employee attrition via **`StackingClassifier`**: 5-fold out-of-fold probabilities from `RandomForest`, `GradientBoosting`, `XGBoost`, and `MLPClassifier` are combined by a `LogisticRegression` meta-learner.
 
